@@ -2,10 +2,44 @@
 ## Hello and Welcome!
 Zakari, Abdulmuhaymin. Class ID of 25
 
-Welcome to this part of the wiki where we will present the process of solving the Case-2 of project-based exam-1.
+***
+
+###  Team Members 
+
+Roshini Varada         --Facebook Mutual Friends
+
+Zakari, Abdulmuhaymin  --Youtube analysis
+
+Sarika Reddy Kota      -- Hive Use case
+
+Pallavi Arikatla       -- Solr use case
+
+***
+### links
+
+Use-case1 -FacebookMutualFriends
+Project-link -https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case1-FacebookMutualFriends
+
+Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case1-FacebookMutualFriends
+
+Use-case2-YouTubeAnalysis
+Project-link-https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case2-YouTubeAnalysis
+
+Wiki-link-https://github.com/RoshiniVarada/BDP_Projects/wiki/Case2-YouTubeAnalysis
+
+Use-case3- Hive_UseCase
+Project-link- https://github.com/RoshiniVarada/BDP_Projects/tree/master/Case3_HiveUseCase
+
+Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case3_Hive_Usecase
+
+Use-case4- Solr_Usecase
+Project-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
+
+Wiki-link- https://github.com/RoshiniVarada/BDP_Projects/wiki/Case4-Solr
 
 
 ***
+Welcome to this part of the wiki where we will present the process of solving the Case-2 of project-based exam-1.
 
 ### Idea
 The idea is the project, in general, is to perform the methods and technologies we've learned so far in the class of Big Data Programming on real-life scenarios such as this one. The Hadoop echo system was made to support this amount of gigantic datasets that require a lot of processing powers and smart algorithms such as MapReduce approaches, and this is what we implement to solve this issue in particular. Other products like Hive and Solr are also beneficial to the project as well and they will be presented in the next wiki pages of the project to facilitate solving those tasks.
@@ -27,17 +61,17 @@ In this case, the team will make analytics and studies on top of a youtube datas
 
 This dataset was dragged from youtube, and it has many columns. We will be focusing on several columns from this dataset that serve our purpose of solving the required tasks or cases.
 The columns description are can be represented as the following:
-* > `Column 1: Video id of 11 characters.
-* > Column 2: uploader of the video
-* > Column 3: Interval between the day of establishment of YouTube and the date of uploading of the video.
-* > Column 4: Category of the video.
-* > Column 5: Length of the video.
-* > Column 6: Number of views for the video.
-* > Column 7: Rating on the video.
-* > Column 8: Number of ratings given for the video
-* > Column 9: Number of comments done on the videos.
-* > Column 10: Related video ids with the uploaded video.
-`
+*  Column 1: Video id of 11 characters.
+*  Column 2: uploader of the video
+*  Column 3: Interval between the day of establishment of YouTube and the date of uploading of the video.
+*  Column 4: Category of the video.
+*  Column 5: Length of the video.
+*  Column 6: Number of views for the video.
+*  Column 7: Rating on the video.
+*  Column 8: Number of ratings given for the video
+*  Column 9: Number of comments done on the videos.
+*  Column 10: Related video ids with the uploaded video.
+
 ### Problem Statement 1:
 in this segment of the tasks, the team should work on a Hadoop job that built on top of the famous MapReduce approach to try extracting the top 5 categories with the maximum number of videos uploaded, and this is according to the dataset we have available.
 
@@ -121,5 +155,7 @@ And finally, we will call the sort command again on Linux to get the top 10 vide
 ### Challenges 
 When it comes to challenges, I was favored that everything went smoothly in this segment of the project. The thing that worths mentioning is that Hadoop itself requires many configurations since I've used a self-installed version and not the one included with the virtual image of Cloudera. This made the starting point of the development a little bit late, but everything run perfectly once we had the environment ready to go. Another thing to mention here is the MapReduce job default set up where we need to handle the files that will be entered to Hadoop file system properly and that can be done by writing the suitable conf variables in the main methods of our java classes as well as a flawless code on both map and reduce methods. Lastly, the remote communication between my team and I is no the best way to get such a project done perfectly, but this is the best thing to achieve under the current circumstances.
 
+
+***
 
 This concludes the statement-2, please refer to Case 3 to see the Hive job solution process.
