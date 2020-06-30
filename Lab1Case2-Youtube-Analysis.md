@@ -23,6 +23,8 @@ The columns description are can be represented as the following:
 ### Problem Statement 1:
 in this segment of the tasks, the team should work on a Hadoop job that built on top of the famous MapReduce approach to try extracting the top 5 categories with the maximum number of videos uploaded, and this is according to the dataset we have available.
 
+![](https://raw.githubusercontent.com/RoshiniVarada/BDP_Projects/master/Case2-YouTubeAnalysis/Algorithm/Untitled-1.png)
+
 before going deep on the technical part, let us see a glance of the MapReduce methods:
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case2-YouTubeAnalysis/Screenshots/Annotation%202020-06-29%20221306.jpg)
