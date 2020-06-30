@@ -1,6 +1,24 @@
+
 ## Hello and Welcome!
+Zakari, Abdulmuhaymin. Class ID of 25
+
 Welcome to this part of the wiki where we will present the process of solving the Case-2 of project-based exam-1.
+
+
+***
+
+### Idea
+The idea is the project, in general, is to perform the methods and technologies we've learned so far in the class of Big Data Programming on real-life scenarios such as this one. The Hadoop echo system was made to support this amount of gigantic datasets that require a lot of processing powers and smart algorithms such as MapReduce approaches, and this is what we implement to solve this issue in particular. Other products like Hive and Solr are also beneficial to the project as well and they will be presented in the next wiki pages of the project to facilitate solving those tasks.
+***
+### Usage in Today's world
+This project as many ICPs we have faced so far in this class discusses and benefits from many products of Apache that were designed to handle the fairly new trend of computer science, BIG DATA. Taking the well-famous MapReduce method as an example, the developers will be able to process a huge amount of datasets across a cluster to make many studies, queries, and patter extraction from over them. The thing that was not really accessible before, these days however and after deploying these magnificent file systems, It's really possible to make such data pressing and not only locally, but on deployed systems that run on-premise in the services' clouds.
+Please note that this wiki describes the part I've worked on from the project entirely.
+
+***
+
+
 In this case, the team will make analytics and studies on top of a youtube dataset that was provided by the instructor. The first thing that will well see is a small description of the dataset.
+
 
 ### DATASET:
 
@@ -60,7 +78,8 @@ Finally, we've used the terminal to call the sort command, sort the top 5 lines 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case2-YouTubeAnalysis/Screenshots/Annotation%202020-06-29%20221822.jpg)
 
 This concludes the statement-1.
- 
+ ***
+
 ### Problem Statement 2:
 
 In this statement, the team should work on another job that will extract the top 10 rated videos on YouTube according to this dataset. So since we know the procedure, let us see the Map method of this job:
@@ -94,5 +113,13 @@ The result:
 And finally, we will call the sort command again on Linux to get the top 10 video IDs order by the second column, numerically reversed:
 
 ![](https://github.com/RoshiniVarada/BDP_Projects/blob/master/Case2-YouTubeAnalysis/Screenshots/Annotation%202020-06-29%20222443.jpg)
+
+
+***
+
+
+### Challenges 
+When it comes to challenges, I was favored that everything went smoothly in this segment of the project. The thing that worths mentioning is that Hadoop itself requires many configurations since I've used a self-installed version and not the one included with the virtual image of Cloudera. This made the starting point of the development a little bit late, but everything run perfectly once we had the environment ready to go. Another thing to mention here is the MapReduce job default set up where we need to handle the files that will be entered to Hadoop file system properly and that can be done by writing the suitable conf variables in the main methods of our java classes as well as a flawless code on both map and reduce methods. Lastly, the remote communication between my team and I is no the best way to get such a project done perfectly, but this is the best thing to achieve under the current circumstances.
+
 
 This concludes the statement-2, please refer to Case 3 to see the Hive job solution process.
